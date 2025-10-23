@@ -19,7 +19,7 @@ end
 if nargin >= 2
     ref_path = varargin{2};
 else
-    ref_path = './masks_PPMI/symFPCITtemplate_MNI_norm.nii';  % Default reference template
+    ref_path = './masks/symFPCITtemplate_MNI_norm.nii';  % Default reference template
 end
 
 if nargin >= 3

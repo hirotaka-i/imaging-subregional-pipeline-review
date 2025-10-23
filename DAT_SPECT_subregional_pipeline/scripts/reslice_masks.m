@@ -2,7 +2,7 @@
 function reslice_masks(varargin)
 %% Reslice binary masks to each patient's coregistered SPECT (all patients)
 % - Searches for SPECT per patient (prefers r*flippedZ.nii, else any r*BRAIN_SPECT*.nii)
-% - Reslices masks from masks_PPMI to SPECT grid (SPM Coreg:Write, NN interp)
+% - Reslices masks from masks to SPECT grid (SPM Coreg:Write, NN interp)
 % - Moves r*.nii outputs into each patient's "resliced_masks" folder
 %
 % Usage:
@@ -24,7 +24,7 @@ end
 if nargin >= 2
     masks_dir = varargin{2};
 else
-    masks_dir = './masks_PPMI';  % Default masks directory
+    masks_dir = './masks';  % Default masks directory
 end
 
 if nargin >= 3
