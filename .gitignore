@@ -1,0 +1,11 @@
+DAT_SPECT_subregional_pipeline/priv/*
+DAT_SPECT_subregional_pipeline/coregistered_DAT/*
+DAT_SPECT_subregional_pipeline/masks_PPMI/*
+DAT_SPECT_subregional_pipeline/scripts/logs/*
+DAT_SPECT_subregional_pipeline/results.csv
+
+# Keep .gitkeep files to preserve folder structure
+!DAT_SPECT_subregional_pipeline/priv/.gitkeep
+!DAT_SPECT_subregional_pipeline/coregistered_DAT/.gitkeep
+!DAT_SPECT_subregional_pipeline/masks_PPMI/.gitkeep
+!DAT_SPECT_subregional_pipeline/scripts/logs/.gitkeep
