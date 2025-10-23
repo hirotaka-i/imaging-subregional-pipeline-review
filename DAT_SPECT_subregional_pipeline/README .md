@@ -20,7 +20,7 @@ Required .nii files:
    - Striatal masks: `aCAU_lh_bin.nii`, `aCAU_rh_bin.nii`, etc. (from ATAG atlas)
    - Substantia nigra masks: `SN_L_binary.nii`, `SN_R_binary.nii`
 
-**Note:** These are standard neuroanatomical masks in MNI space, suitable for any DaT-SPECT study after proper co-registration.
+**Note:** These are standard neuroanatomical masks in MNI space, suitable for any DaT-SPECT study after proper co-registration. These files can be downloaded [here](https://github.com/MJFF-ResearchCommunity/Imaging/tree/c3fa584c28909d0eea2966856175fcd74b846e81/DAT_SPECT_subregional_pipeline/masks)
 
 ## Usage
 
@@ -94,7 +94,10 @@ If you encounter errors about missing .nii files in `masks/`, verify that all re
 - Reference masks: `JHU-SLF-binary.nii`, `fOccipital_bin.nii`
 - ROI masks: All striatal and substantia nigra binary masks (derived from standard atlases)
 
-These could be downloadable from [here](https://www.nitrc.org/projects/atag/https://github.com/MJFF-ResearchCommunity/Imaging/tree/c3fa584c28909d0eea2966856175fcd74b846e81/DAT_SPECT_subregional_pipeline/masks)
+**Note:** Due to file size limitations, .nii mask files are not included in this repository. You will need to:
+1. Obtain the mask files from the original data source
+2. Generate them using the referenced atlases (see "Atlases Used" section)
+3. Contact the authors for access to the specific mask files used
 
 ## Software & Versions
 
